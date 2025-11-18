@@ -1,0 +1,1 @@
+-c --device DARMP -D__EVAL -g -O0 --apcs=interwork -I "C:\Keil4\ARM\INC\Philips" -o "ss.o" --omf_browse "ss.crf" --depend "ss.d" "ss.c"

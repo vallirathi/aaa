@@ -1,0 +1,1 @@
+-c --device DARMP -D__EVAL -g -O0 --apcs=interwork -I "C:\Keil4\ARM\INC\Philips" -o "suvi.o" --omf_browse "suvi.crf" --depend "suvi.d" "suvi.c"

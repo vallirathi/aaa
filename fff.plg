@@ -1,0 +1,29 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+D:\aaa\fff.uvproj
+Project File Date:  05/08/2025
+
+<h2>Output:</h2>
+Build target 'Target 1'
+compiling ss.c...
+ss.c(1): error:  #24: invalid octal digit
+ss.c(1): error:  #77-D: this declaration has no storage class or type specifier
+ss.c(1): error:  #65: expected a ";"
+ss.c(2): error:  #77-D: this declaration has no storage class or type specifier
+ss.c(2): error:  #10: "#" not expected here
+ss.c(2): error:  #40: expected an identifier
+ss.c(3): error:  #77-D: this declaration has no storage class or type specifier
+ss.c(3): error:  #10: "#" not expected here
+ss.c(3): error:  #40: expected an identifier
+ss.c(3): error:  #24: invalid octal digit
+ss.c(4): error:  #20: identifier "ADD" is undefined
+ss.c(5): error:  #20: identifier "SUB" is undefined
+ss.c(6): error:  #20: identifier "MUL" is undefined
+ss.c(7): error:  #20: identifier "DIV" is undefined
+ss.c(8): warning:  #1-D: last line of file ends without a newline
+ss.c(8): error:  #77-D: this declaration has no storage class or type specifier
+ss.c(8): error: At end of source:  #65: expected a ";"
+Target not created

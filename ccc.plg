@@ -1,0 +1,20 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+D:\aaa\ccc.uvproj
+Project File Date:  05/08/2025
+
+<h2>Output:</h2>
+Build target 'Target 1'
+assembling Startup.s...
+compiling suvi.c...
+suvi.c(1): warning:  #14-D: extra text after expected end of preprocessing directive
+suvi.c(1): error:  #5: cannot open source input file "reg51.h": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling suvi.c...
+suvi.c(1): warning:  #14-D: extra text after expected end of preprocessing directive
+suvi.c(1): error:  #5: cannot open source input file "reg51.h": No such file or directory
+Target not created
